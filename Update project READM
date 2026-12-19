@@ -1,0 +1,30 @@
+# Online Shoppers' Purchasing Intention Prediction
+
+## Project Overview
+This project uses data mining and machine learning techniques to predict whether an online shopping visitor will make a purchase based on their browsing behaviour.
+
+## Dataset
+Online Shoppers Purchasing Intention Dataset from Kaggle.
+
+[Dataset link](https://www.kaggle.com/datasets/imakash3011/online-shoppers-purchasing-intention-dataset)
+
+## Tools and Technologies
+- Python
+- Jupyter Notebook
+- Pandas and NumPy
+- Matplotlib and Seaborn
+- Scikit-learn
+
+## Methods
+- Data cleaning and preprocessing
+- Exploratory Data Analysis (EDA)
+- K-Means clustering
+- Logistic Regression
+- Decision Tree Classification
+- Model evaluation
+
+## Project Objective
+The objective is to identify patterns in online shopping sessions and build predictive models that can classify whether a visitor is likely to make a purchase.
+
+## Author
+Student project – Mining and Predictive Analytics.
